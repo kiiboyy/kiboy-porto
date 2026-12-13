@@ -1,0 +1,25 @@
+{
+  "name": "@rizki/contact-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Microservice: menerima pesan dari form kontak dan meneruskannya ke email (Resend).",
+  "scripts": {
+    "dev": "tsx watch src/dev.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@rizki/content": "workspace:*",
+    "hono": "^5.0.2"
+  },
+  "devDependencies": {
+    "@hono/node-server": "^2.1.11",
+    "@rizki/tsconfig": "workspace:*",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

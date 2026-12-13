@@ -1,0 +1,1 @@
+{ "extends": "@rizki/tsconfig/service.json", "include": ["src"] }
