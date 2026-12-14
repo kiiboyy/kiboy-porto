@@ -25,9 +25,9 @@ Bahasa UI & dokumentasi: **Bahasa Indonesia**.
 - Tambah/ubah perilaku service → tambah test di `src/*.test.ts` (Vitest, `app.request()`).
 
 ## Aturan desain (ringkas dari docs/DESIGN.md)
-- Warna hanya lewat token Tailwind: `bg`, `surface`, `surface-2`, `ink`, `muted`, `line`, `accent`, `bronze`.
+- Warna hanya lewat token Tailwind: `bg`, `surface`, `surface-2`, `ink`, `muted`, `line`, `accent`, `bronze` (+ tetap: `night`, `navy`, `gold`, `cream`).
 - Kontainer `.container-apple` (980px). Judul section = kalimat pendek diakhiri titik.
-- Satu aksen (kobalt). Perunggu hanya untuk tanggal. Cek light + dark + 390px.
+- Palet midnight navy: #101820 · #243746 · #C49A6C · #E8E4DC. Satu aksen (navy di light, gold di dark). Perunggu hanya untuk tanggal. Cek light + dark + 390px.
 - Hormati `prefers-reduced-motion`; semua kontrol bisa dipakai dengan keyboard.
 
 ## Jangan

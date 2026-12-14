@@ -40,7 +40,7 @@ export const skillGroupSchema = z.object({
 export const galleryItemSchema = z.object({
   id: z.string(),
   title: z.string(),
-  category: z.enum(["Otomotif", "Event", "Wisuda"]),
+  category: z.enum(["Otomotif", "Event", "Wisuda", "Kegiatan"]),
   /** Path di apps/web/public, mis. "/gallery/drift-01.jpg". Kosongkan untuk placeholder. */
   src: z.string().optional(),
   alt: z.string(),
@@ -60,6 +60,8 @@ export const profileSchema = z.object({
     linkedin: z.url(),
   }),
   cvUrl: z.string(),
+  /** Foto profil di apps/web/public. */
+  photo: z.string().optional(),
 });
 
 export const portfolioSchema = z.object({

@@ -1,11 +1,11 @@
-# DESIGN.md — Sistem Desain "Midnight Steel"
+# DESIGN.md — Sistem Desain "Midnight Navy"
 
 Panduan visual portofolio Muhammad Rizki Sabni. Terinspirasi dari bahasa desain halaman produk Apple:
-tipografi besar, ruang kosong lega, satu aksen warna, gerak yang tenang. Palet maskulin: biru malam,
-baja, dan sentuhan perunggu.
+tipografi besar, ruang kosong lega, satu aksen warna, gerak yang tenang. Palet: midnight navy,
+cream, dan sentuhan gold.
 
 > **Aturan emas:** semua warna & ukuran berasal dari token di `apps/web/src/app/globals.css`.
-> Jangan menulis hex langsung di komponen (kecuali hero, yang selalu gelap).
+> Jangan menulis hex langsung di komponen (hero memakai token tetap `night`/`navy`/`gold`/`cream`).
 
 ---
 
@@ -14,44 +14,47 @@ baja, dan sentuhan perunggu.
 | Prinsip | Artinya di kode |
 |---|---|
 | **Konten adalah pahlawan** | Teks besar, sedikit dekorasi. Satu ide per section. |
-| **Satu aksen** | Biru kobalt hanya untuk aksi & penanda. Perunggu hanya untuk tanggal/periode. |
+| **Satu aksen** | Navy (light) / gold (dark) hanya untuk aksi & penanda. Perunggu hanya untuk tanggal/periode. |
 | **Ruang = kemewahan** | Section `py-24 md:py-32`, kontainer maks. 980px (lebar khas apple.com). |
 | **Gerak yang tenang** | Fade-up 24px, 0,7 dtk, kurva Apple. Mati otomatis bila *reduced motion*. |
 | **Aksesibel dulu** | Kontras ≥ 4.5:1, fokus terlihat, landmark & label lengkap. |
 
 ## 2. Warna
 
+Palet dasar: **Midnight** `#101820` · **Navy** `#243746` · **Gold** `#C49A6C` · **Cream** `#E8E4DC`.
+
 ### Light
 | Token | Hex | Pakai untuk |
 |---|---|---|
-| `bg` | `#F5F6F8` | Latar halaman (abu Apple) |
-| `surface` | `#FFFFFF` | Kartu |
-| `surface-2` | `#ECEFF4` | Section selang-seling, input |
-| `ink` | `#0B1220` | Teks utama |
-| `muted` | `#5A6478` | Teks sekunder |
-| `line` | `rgb(11 18 32 / 8%)` | Garis & ring kartu |
-| `accent` | `#2456E6` | Tombol, link, eyebrow (Cobalt) |
-| `bronze` | `#9A6A2A` | Tanggal / periode |
+| `bg` | `#E8E4DC` | Latar halaman (cream) |
+| `surface` | `#F4F1EB` | Kartu |
+| `surface-2` | `#DDD7CB` | Section selang-seling, input |
+| `ink` | `#101820` | Teks utama |
+| `muted` | `#4E5B67` | Teks sekunder |
+| `line` | `rgb(16 24 32 / 10%)` | Garis & ring kartu |
+| `accent` | `#243746` | Tombol, link, eyebrow (navy) |
+| `bronze` | `#8A6236` | Tanggal / periode (gold digelapkan agar kontras di atas cream) |
 
 ### Dark (otomatis via `prefers-color-scheme`)
 | Token | Hex |
 |---|---|
-| `bg` | `#05080E` |
-| `surface` | `#0C121C` |
-| `surface-2` | `#131B28` |
-| `ink` | `#EEF2F8` |
-| `muted` | `#8A96AB` |
-| `accent` | `#5B8BFF` |
-| `bronze` | `#D4A15A` |
+| `bg` | `#101820` |
+| `surface` | `#17222D` |
+| `surface-2` | `#1D2B38` |
+| `ink` | `#E8E4DC` |
+| `muted` | `#9AA5AF` |
+| `accent` | `#C49A6C` (gold) |
+| `bronze` | `#C49A6C` |
 
 ### Tetap (tidak berubah per tema)
 | Token | Hex | Pakai |
 |---|---|---|
-| `navy` | `#0B1A33` | Cahaya hero, galeri |
-| `night` | `#05080E` | Latar hero |
-| Steel | `#3D5A80` → `#6F86A8` | Gradasi tagline & galeri |
+| `night` | `#101820` | Latar hero |
+| `navy` | `#243746` | Cahaya hero, galeri |
+| `gold` | `#C49A6C` | Tombol & aksen hero, ring foto profil |
+| `cream` | `#E8E4DC` | Teks hero |
 
-**Rasio:** ±80% netral (bg/surface/ink), ±15% navy/steel, ≤5% cobalt + perunggu.
+**Rasio:** ±80% netral (cream/midnight), ±15% navy, ≤5% gold.
 
 ## 3. Tipografi
 
@@ -87,11 +90,11 @@ Tidak ada web font → tidak ada layout shift, nol request tambahan.
 | Nav kaca | `components/nav.tsx` | Transparan di hero → `backdrop-blur-xl` + garis tipis setelah scroll. Tinggi 48px seperti apple.com. |
 | Hero | `components/hero.tsx` | Selalu gelap. Nama, tagline gradasi baja, 2 CTA, 3 statistik. |
 | Section | `components/section.tsx` | Eyebrow + judul + intro opsional. Pakai untuk setiap section baru. |
-| Kartu pengalaman | `components/experience.tsx` | Chip tipe, periode perunggu, poin dengan titik kobalt, tag. Hover naik 4px. |
+| Kartu pengalaman | `components/experience.tsx` | Chip tipe, periode perunggu, poin dengan titik aksen, tag. Hover naik 4px. |
 | Galeri bento | `components/gallery.tsx` | Placeholder gradasi bila `src` kosong. |
-| Timeline | `components/organizations.tsx` | Garis kiri + titik kobalt. |
+| Timeline | `components/organizations.tsx` | Garis kiri + titik aksen. |
 | Form kontak | `components/contact-form.tsx` | Validasi Zod yang sama dengan server, honeypot, status ARIA. |
-| Tombol | `.btn .btn-primary` / `.btn .btn-ghost` | Primary = pil kobalt. Ghost = teks kobalt + "›". |
+| Tombol | `.btn .btn-primary` / `.btn .btn-ghost` | Primary = pil aksen. Ghost = teks aksen + "›". |
 
 ## 6. Gerak
 

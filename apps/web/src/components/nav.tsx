@@ -28,7 +28,7 @@ export function Nav({ name, cvUrl }: { name: string; cvUrl: string }) {
       <nav aria-label="Navigasi utama" className="container-apple flex h-12 items-center justify-between">
         <a
           href="#"
-          className={cn("text-[15px] font-semibold tracking-tight", scrolled || open ? "text-ink" : "text-white")}
+          className={cn("text-[15px] font-semibold tracking-tight", scrolled || open ? "text-ink" : "text-cream")}
         >
           {name.split(" ").slice(0, 2).join(" ")}
         </a>
@@ -39,7 +39,7 @@ export function Nav({ name, cvUrl }: { name: string; cvUrl: string }) {
                 href={item.href}
                 className={cn(
                   "text-xs transition-opacity hover:opacity-100",
-                  scrolled ? "text-ink opacity-80" : "text-white opacity-80",
+                  scrolled ? "text-ink opacity-80" : "text-cream opacity-80",
                 )}
               >
                 {item.label}
@@ -47,14 +47,14 @@ export function Nav({ name, cvUrl }: { name: string; cvUrl: string }) {
             </li>
           ))}
           <li>
-            <a href={cvUrl} download className="rounded-full bg-accent px-3 py-1 text-xs font-medium text-white">
+            <a href={cvUrl} download className="rounded-full bg-accent px-3 py-1 text-xs font-medium text-accent-ink">
               Unduh CV
             </a>
           </li>
         </ul>
         <button
           type="button"
-          className={cn("md:hidden", scrolled || open ? "text-ink" : "text-white")}
+          className={cn("md:hidden", scrolled || open ? "text-ink" : "text-cream")}
           aria-expanded={open}
           aria-controls="menu-mobile"
           aria-label={open ? "Tutup menu" : "Buka menu"}

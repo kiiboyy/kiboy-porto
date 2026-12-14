@@ -15,9 +15,10 @@ const span = [
   "md:col-span-2",
 ];
 const tone: Record<GalleryItem["category"], string> = {
-  Otomotif: "from-[#13294b] via-[#0b1a33] to-[#05080e]",
-  Event: "from-[#2a3446] via-[#131b28] to-[#05080e]",
-  Wisuda: "from-[#3d5a80] via-[#1b2a40] to-[#0b1220]",
+  Otomotif: "from-navy via-night to-night",
+  Event: "from-navy to-night",
+  Wisuda: "from-gold/40 via-navy to-night",
+  Kegiatan: "from-navy via-navy to-night",
 };
 
 export function Gallery({ items }: { items: GalleryItem[] }) {
@@ -26,7 +27,7 @@ export function Gallery({ items }: { items: GalleryItem[] }) {
       id="galeri"
       eyebrow="Fotografi"
       title="Momen yang bergerak cepat."
-      intro="Otomotif, panggung, dan hari kelulusan — dibekukan dalam satu bidikan."
+      intro="Otomotif, panggung, hari kelulusan, dan catatan magang — dibekukan dalam satu bidikan."
     >
       <ul className="grid auto-rows-[180px] grid-cols-2 gap-4 md:auto-rows-[220px] md:grid-cols-4">
         {items.map((item, i) => (

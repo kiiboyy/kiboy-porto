@@ -1,36 +1,39 @@
 @import "tailwindcss";
 
 /*
- * Design tokens — "Midnight Steel". Sumber kebenaran: docs/DESIGN.md.
- * Nilai mentah ada di :root (light) dan media dark; Tailwind membaca lewat @theme inline.
+ * Design tokens — "Midnight Navy". Sumber kebenaran: docs/DESIGN.md.
+ * Palet: #101820 · #243746 · #C49A6C · #E8E4DC.
+ * Nilai mentah di :root (light) dan media dark; Tailwind membacanya lewat blok theme di bawah.
  */
 :root {
-  --bg: #f5f6f8;
-  --surface: #ffffff;
-  --surface-2: #eceff4;
-  --ink: #0b1220;
-  --muted: #5a6478;
-  --line: rgb(11 18 32 / 0.08);
-  --accent: #2456e6;
-  --accent-hover: #1b45c2;
-  --accent-ink: #ffffff;
-  --bronze: #9a6a2a;
-  --navy: #0b1a33;
-  --night: #05080e;
+  --bg: #e8e4dc;
+  --surface: #f4f1eb;
+  --surface-2: #ddd7cb;
+  --ink: #101820;
+  --muted: #4e5b67;
+  --line: rgb(16 24 32 / 0.1);
+  --accent: #243746;
+  --accent-hover: #101820;
+  --accent-ink: #e8e4dc;
+  --bronze: #8a6236;
+  --navy: #243746;
+  --night: #101820;
+  --gold: #c49a6c;
+  --cream: #e8e4dc;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #05080e;
-    --surface: #0c121c;
-    --surface-2: #131b28;
-    --ink: #eef2f8;
-    --muted: #8a96ab;
-    --line: rgb(255 255 255 / 0.08);
-    --accent: #5b8bff;
-    --accent-hover: #7aa1ff;
-    --accent-ink: #05080e;
-    --bronze: #d4a15a;
+    --bg: #101820;
+    --surface: #17222d;
+    --surface-2: #1d2b38;
+    --ink: #e8e4dc;
+    --muted: #9aa5af;
+    --line: rgb(232 228 220 / 0.1);
+    --accent: #c49a6c;
+    --accent-hover: #d4b088;
+    --accent-ink: #101820;
+    --bronze: #c49a6c;
   }
 }
 
@@ -47,6 +50,8 @@
   --color-bronze: var(--bronze);
   --color-navy: var(--navy);
   --color-night: var(--night);
+  --color-gold: var(--gold);
+  --color-cream: var(--cream);
 
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter",
     "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;

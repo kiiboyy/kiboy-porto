@@ -20,6 +20,7 @@ const raw: Portfolio = {
       linkedin: "https://www.linkedin.com/in/muhammad-rizki-sabni-117113437",
     },
     cvUrl: "/cv/CV-Muhammad-Rizki-Sabni.pdf",
+    photo: "/profile/rizki-sabni.jpg",
   },
   education: [
     {
@@ -49,7 +50,7 @@ const raw: Portfolio = {
       type: "Freelance",
       period: { start: "2026" },
       highlights: [
-        "Mendokumentasikan momen wisuda: foto individu, keluarga, dan kelompok.",
+        "Memotret potret individu wisudawan dengan konsep dan lokasi kampus.",
         "Menyeleksi dan menyunting dasar foto sebelum diserahkan kepada klien.",
       ],
       tags: ["Fotografi", "Portrait"],
@@ -125,21 +126,48 @@ const raw: Portfolio = {
   skills: [
     {
       label: "Keahlian Teknis",
-      items: ["Fotografi Event", "Fotografi Otomotif", "Survei & Observasi", "Administrasi"],
+      items: [
+        "Fotografi Event",
+        "Fotografi Otomotif",
+        "Fotografi Portrait",
+        "Editing Foto Dasar",
+        "Survei & Observasi",
+        "Administrasi & Notulensi",
+        "Microsoft Office",
+      ],
     },
     {
       label: "Soft Skills",
-      items: ["Kepemimpinan", "Komunikasi", "Kerja Sama Tim", "Manajemen Waktu"],
+      items: [
+        "Komunikatif",
+        "Kepemimpinan",
+        "Kerja Sama Tim",
+        "Manajemen Waktu",
+        "Adaptif",
+        "Teliti",
+        "Problem Solving",
+        "Public Speaking",
+      ],
     },
-    { label: "Bahasa", items: ["Bahasa Indonesia", "Bahasa Arab"] },
+    {
+      label: "Bahasa",
+      items: ["Bahasa Indonesia — Penutur asli", "Bahasa Arab — Menengah", "Bahasa Inggris — Dasar"],
+    },
   ],
+  // Urutan mengikuti pola bento di components/gallery.tsx: besar, kecil, kecil, lebar, lebar, lebar.
   gallery: [
-    { id: "g1", title: "Lomba Drift", category: "Otomotif", alt: "Mobil drift di lintasan" },
-    { id: "g2", title: "Pameran Mobil", category: "Otomotif", alt: "Mobil di area pameran" },
-    { id: "g3", title: "Konser", category: "Event", alt: "Panggung konser" },
-    { id: "g4", title: "Mobil LA", category: "Otomotif", alt: "Foto detail mobil" },
-    { id: "g5", title: "Wisuda", category: "Wisuda", alt: "Potret wisudawan" },
-    { id: "g6", title: "Momen Keluarga", category: "Wisuda", alt: "Foto keluarga saat wisuda" },
+    { id: "drift", title: "Lomba Drift", category: "Otomotif", src: "/gallery/drift-gr86.jpg", alt: "Mobil GR86 melakukan drift di depan tribun penonton" },
+    { id: "wisuda-1", title: "Wisuda", category: "Wisuda", src: "/gallery/wisuda-02.jpg", alt: "Potret wisudawan bertoga di tangga gedung kampus" },
+    { id: "la-malam", title: "Mobil LA Malam Hari", category: "Otomotif", src: "/gallery/mobil-la-malam.jpg", alt: "Truk LED LA Ice di jalan kota pada malam hari" },
+    { id: "konser-1", title: "Konser", category: "Event", src: "/gallery/konser-01.jpg", alt: "Band tampil di panggung dengan lampu hijau" },
+    { id: "la-sate", title: "Mobil LA", category: "Otomotif", src: "/gallery/mobil-la-gedung-sate.jpg", alt: "Truk LED LA Ice melintas di depan Gedung Sate" },
+    { id: "autokhana", title: "Autokhana", category: "Otomotif", src: "/gallery/autokhana.jpg", alt: "Mobil pikap modifikasi di arena autokhana" },
+    { id: "wisuda-2", title: "Wisuda", category: "Wisuda", src: "/gallery/wisuda-01.jpg", alt: "Potret wisudawan berjas hitam bersandar di dinding batu" },
+    { id: "la-2", title: "Mobil LA", category: "Otomotif", src: "/gallery/mobil-la-02.jpg", alt: "Truk LED LA Ice dari samping" },
+    { id: "la-3", title: "Gedung Sate", category: "Otomotif", src: "/gallery/mobil-la-03.jpg", alt: "Truk LED LA Ice dan pengendara motor di depan Gedung Sate" },
+    { id: "konser-2", title: "Konser", category: "Event", src: "/gallery/konser-02.jpg", alt: "Musisi berinteraksi dengan penonton di atas panggung" },
+    { id: "kua-1", title: "Magang KUA", category: "Kegiatan", src: "/gallery/magang-kua-01.jpg", alt: "Mahasiswa magang bersama pegawai KUA Batununggal" },
+    { id: "kua-2", title: "Observasi KUA", category: "Kegiatan", src: "/gallery/magang-kua-02.jpg", alt: "Mahasiswa magang bersama pegawai KUA di depan spanduk Siap Nikah" },
   ],
 };
 
